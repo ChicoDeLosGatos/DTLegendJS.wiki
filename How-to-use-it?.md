@@ -83,5 +83,3 @@
 ## Example 4: Without people
 ![Example 4. Without people](https://imgur.com/We5i4Nc.png)
 
-*Current version: 0.1.*
-
