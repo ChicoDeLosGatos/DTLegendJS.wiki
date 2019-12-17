@@ -1,1 +1,1 @@
-Welcome to the DTLegendJS wiki!
+Here you'll able to find a basic usage tutorial, and eventually, information about what's new in the coming updates of the code version. I'll try to keep this document updated!
