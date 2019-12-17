@@ -1,4 +1,3 @@
-# Sample code
 ## HTML:
 `<body>`<br/>
 `...`<br/>
